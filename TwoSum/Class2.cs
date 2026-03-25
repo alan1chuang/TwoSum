@@ -18,7 +18,7 @@ namespace TwoSum
                 var diff = target - nums[i];
                 if (numHash.ContainsKey(diff))
                 {
-                    return new int[] { i, (int)numHash[diff] };
+                    return new int[] { (int)numHash[diff], i };
                 }
                 else
                 {
